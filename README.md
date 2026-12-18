@@ -1,6 +1,6 @@
 # Predicting next-day rain in Gia Lam, Hanoi
 
-**VinUniversity · DATA1010 · Group D**  
+**VinUniversity · DATA1010**  
 Python · pandas · scikit-learn · Matplotlib · Seaborn
 
 How many rainy days could we catch by lowering the warning threshold? On 548 test days, lowering the logistic regression cutoff from 0.50 to 0.30 caught **25 more rainy days** and triggered **40 additional false alarms**. The right cutoff depends on the cost of each error.
